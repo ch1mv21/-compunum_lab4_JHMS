@@ -4,7 +4,7 @@
 | Integrante | RUT | Sección |
 |---|---|---|
 | José Herrera | [21.360.734-0] | [2] |
-| Manuel Soto | [completar] | [2] |
+| Manuel Soto | [21.654.142-1] | [2] |
 
 **Repositorio:** https://github.com/ch1mv21/-compunum_lab4_JHMS
 
