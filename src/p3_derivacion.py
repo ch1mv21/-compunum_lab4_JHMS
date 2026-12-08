@@ -73,3 +73,7 @@ class Derivacion:
     def a_m3_por_hora(intensidad_mm_h, area_km2):
         """mm/h sobre un area en km2 -> m3/h (1 mm = 0,001 m ; 1 km2 = 1.000.000 m2)."""
         return intensidad_mm_h * 0.001 * area_km2 * 1_000_000
+
+if __name__ == "__main__":
+    from main import Laboratorio4
+    Laboratorio4().pregunta_3()

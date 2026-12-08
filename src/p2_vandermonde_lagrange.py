@@ -171,3 +171,7 @@ class VandermondeLagrange:
         fecha = origen + timedelta(days=t_dias)
         fecha = fecha + timedelta(seconds=30)
         return fecha.replace(second=0, microsecond=0)
+
+if __name__ == "__main__":
+    from main import Laboratorio4
+    Laboratorio4().pregunta_2()
