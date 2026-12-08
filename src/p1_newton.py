@@ -117,3 +117,7 @@ class Newton:
             "absoluto": abs(error_real),
             "relativo_pct": abs(error_real) / abs(valor_real) * 100.0,
         }
+
+if __name__ == "__main__":
+    from main import Laboratorio4
+    Laboratorio4().pregunta_1()

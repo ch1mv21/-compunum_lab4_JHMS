@@ -58,5 +58,5 @@ P₃(t) = 1072.9900*(t-1)(t-2)(t-3)/(-6) + 3442.5000*(t-0)(t-2)(t-3)/(2) + 5481.
 
 - NumPy (polyfit grado 3): -329.9750, 824.8050, 1874.6800, 1072.9900
 - Propio (Vandermonde):    -329.9750, 824.8050, 1874.6800, 1072.9900
-- Diferencia máxima entre coeficientes: 1.34e-11
+- Diferencia máxima entre coeficientes: 5.23e-12
 
