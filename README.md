@@ -3,7 +3,7 @@
 
 **Integrantes:** José Herrera y Manuel Soto
 **Sección:** [2]
-**Repositorio:** https://github.com/ch1mv21/-compunum_lab4_JHMS
+**Repositorio:** https://github.com/ch1mv21/computacionnumerica_lab4_JHMS
 
 ---
 

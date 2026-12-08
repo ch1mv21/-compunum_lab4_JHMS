@@ -6,7 +6,7 @@
 | José Herrera | 21.360.734-0 | 2 |
 | Manuel Soto | 21.654.142-1 | 2 |
 
-**Repositorio:** https://github.com/ch1mv21/-compunum_lab4_JHMS
+**Repositorio:** https://github.com/ch1mv21/computacionnumerica_lab4_JHMS
 
 > **Convenciones:** todos los resultados usan 4 decimales y llevan unidades (mm, h, m³/s, m³).
 > Los valores de este informe salen de los scripts de `src/`; las tablas completas quedan en `results/`.
