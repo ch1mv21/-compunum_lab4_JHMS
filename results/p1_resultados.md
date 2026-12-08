@@ -54,5 +54,5 @@ Las dos fórmulas son el mismo polinomio de grado 4 (unicidad del interpolante);
 
 ## Verificación
 
-- NumPy (polyfit grado 4): P(48) = 82.9100 mm (diferencia con el método propio: 3.47e-11 mm)
+- NumPy (polyfit grado 4): P(48) = 82.9100 mm (diferencia con el método propio: 3.11e-11 mm)
 

@@ -7,7 +7,7 @@ Fecha: 12/12/2026
 import sys
 from pathlib import Path
 
-RAIZ = Path(__file__).resolve().parent
+RAIZ = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(RAIZ / "src"))      
 
 import numpy as np                          # solo para VERIFICAR, no para calcular
