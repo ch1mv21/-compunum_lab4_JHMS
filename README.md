@@ -47,7 +47,8 @@ de ese evento para:
 
 ## 3. Cómo ejecutar
 
-**Requisitos:** Python [completar con la salida de `python --version`] y las librerías de `requirements.txt`.
+**Requisitos:** Python 3.13.14
+librerías: numpy, matplotlib
 
 ```bash
 # 1. Clonar en una carpeta llamada lab4
