@@ -104,8 +104,8 @@ Fórmula por bloque: ∫ ≈ 2h/45 · [7f0 + 32f1 + 12f2 + 32f3 + 7f4]
 
 - Trapecio con NumPy: 2652.2549 Mm³ (diferencia 0.00e+00 m³)
 - Cada regla cerrada equivale a integrar exactamente el polinomio que interpola el bloque. Verificación con np.polyfit + np.polyint por bloque:
-  - Trapecio: 2652.2549 Mm³ (diferencia relativa 3.60e-16)
+  - Trapecio: 2652.2549 Mm³ (diferencia relativa 1.80e-16)
   - Simpson 1/3: 2666.1292 Mm³ (diferencia relativa 5.37e-16)
-  - Simpson 3/8: 2666.2148 Mm³ (diferencia relativa 1.07e-15)
-  - Newton-Cotes n = 4: 2659.9633 Mm³ (diferencia relativa 2.98e-14)
+  - Simpson 3/8: 2666.2148 Mm³ (diferencia relativa 7.15e-16)
+  - Newton-Cotes n = 4: 2659.9633 Mm³ (diferencia relativa 7.89e-15)
 
