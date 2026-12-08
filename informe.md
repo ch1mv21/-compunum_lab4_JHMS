@@ -406,7 +406,7 @@ Comparando la diferencia entre las reglas (cerca de 14 Mm^3. 0,5%) con la incert
 ## Prompts utilizados
 | N° | Pregunta e inciso | Herramienta y modelo | Prompt (textual) | Qué usó de la respuesta | Cómo lo verificó |
 |---|---|---|---|---|---|
-| 1 | Pregunta 5 y organización del repositorio | Claude (Claude Opus 5.5) | "quiero que ahora analices el repositorio y me indiques que es lo que falta, lo otro es que te quiero preguntar si es que es necesario que yo tenga mi rama? lo pregunto por que entro a github en el repo que estamos usando y no veo mi rama. veamos como seguimos este trabajo." | Diagnóstico de que las clases de P1 a P3 aún no imprimían ni guardaban resultados. | Ejecutamos p5_volumenes.py después de unir la rama de Manuel y calculamos a mano 155.8 · 0.001 · 232000000 = 36145600 m³, igual al script. |
+| 1 | Pregunta 5 y organización del repositorio | Claude (Claude Opus 5.5) | "quiero que ahora analices el repositorio y, nos indiques si es que hay algún error en los archivos actuales." | Diagnóstico de que las clases de P1 a P3 aún no imprimían ni guardaban resultados. | Ejecutamos p5_volumenes.py después de unir la rama de Manuel y calculamos a mano 155.8 · 0.001 · 232000000 = 36145600 m³, igual al script. |
 
 
 ### Verificación y límites de la IA

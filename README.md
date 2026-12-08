@@ -47,7 +47,7 @@ de ese evento para:
 
 ## 3. Cómo ejecutar
 
-**Requisitos:** Python [3.13.14]
+**Requisitos:** Python 3.13.14
 librerías: numpy, matplotlib
 
 ```bash
