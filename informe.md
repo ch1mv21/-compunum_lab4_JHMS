@@ -2,16 +2,11 @@
 ## Sistema frontal de junio de 2023 en el Maule
 
 | Integrante | RUT | Sección |
-|---|---|---|
 | José Herrera | 21.360.734-0 | 2 |
 | Manuel Soto | 21.654.142-1 | 2 |
 
 **Repositorio:** https://github.com/ch1mv21/computacionnumerica_lab4_JHMS
 
-> **Convenciones:** todos los resultados usan 4 decimales y llevan unidades (mm, h, m³/s, m³).
-> Los valores de este informe salen de los scripts de `src/`; las tablas completas quedan en `results/`.
-
----
 
 ## Pregunta 1 — Recuperar el dato perdido (Interpolación de Newton)
 
@@ -499,8 +494,8 @@ La suma Σ i_k·Δt es telescópica: cada (P(t_{k+1}) − P(t_k)) se cancela con
 | N° | Pregunta e inciso | Herramienta y modelo | Prompt (textual) | Qué usó de la respuesta | Cómo lo verificó |
 |---|---|---|---|---|---|
 | 1 | Pregunta 5 y organización del repositorio | Claude (Claude Opus 5.5) | "ahora quiero que analices el repositorio y me indiques si hay algun tipo de error" | Nueva versión de p5_volumenes.py que usa la clase Newton de Manuel, y el diagnóstico de que las clases de P1 a P3 aún no imprimían ni guardaban resultados. | Ejecutamos p5_volumenes.py después de unir la rama de Manuel y calculamos a mano 155.8 · 0.001 · 232000000 = 36145600 m³, igual al script. |
-| 2 | Enunciado y planificación (todas las preguntas) | Claude (Claude Opus 5.5) | «COMPLETAR: pegar aquí el prompt textual usado para analizar el enunciado y planificar el trabajo» | «COMPLETAR» | «COMPLETAR» |
-| 3 | P4 y P5.1 (interpretaciones) | Claude (Claude Opus 5.5) | «COMPLETAR: pegar el prompt textual con que se pidieron comparaciones para las interpretaciones (ej. las 74 veces)» | La comparación de que el río evacuó unas 74 veces el agua caída sobre Talca. | Calculamos 2666.1292 / 36.1456 ≈ 73.76 con calculadora. |
+| 2 | Enunciado y planificación (todas las preguntas) | Claude (Claude Opus 5.5) | Analiza el PDF del Laboratorio 4, explícame qué pide cada pregunta, la estructura mínima del repositorio y ayúdame a planificar el desarrollo del sistema
+| 3 | P4 y P5.1 (interpretaciones) | Claude (Claude Opus 5.5) | "Con los resultados de la P4 (2666.1292 Mm³) y de la P5.1 (36.1456 Mm³), ¿qué comparación física tiene sentido hacer en las interpretaciones para relacionar el caudal del río con la lluvia sobre Talca?"
 | 4 | Revisión completa contra la rúbrica (P1 a P5, README) | Google Antigravity (Claude Opus 5.5) | "Analiza este zip con todo el contenido de mi evaluacion U4. Verifica mi proyecto junto a la rubrica de evalaucion y dime que nota me pondrias, que tengo que modificar para alcanzar la nota 7.0" | El diagnóstico de que las secciones P1 a P3 del informe estaban vacías, que el nombre del repositorio no seguía el formato y que p1, p2 y p3 no imprimían nada al ejecutarlos. | Ejecutamos `python src/p1_newton.py`, `p2` y `p3` y confirmamos que no mostraban nada; luego agregamos el bloque `if __name__ == "__main__"` y comprobamos que generan `results/p1..p3_resultados.md`. |
 | 5 | P1.3, P1.4, P2.4, P3.1, P3.2, P3.4, P4 (resumen), P5.1, P5.3, P5.4 y README | Google Antigravity (Claude Opus 5.5) | "Esta era el .zip. Realiza el mismo analisis y dime que puntaje tendria por pauta. Adjuntame los archivos que tenga que modificar para obtener la nota maxima, manteniendo los patrones, diseño y arquitectura de mi sistema" | Corrección de interpretaciones: el signo del error en 1.3 (el valor real predicho es ≈83.41 mm, no 82.41 mm), P(78) = 148.2 mm (no 136.2 mm), día de mayor bajada t = 4 (no día 3), cierre del resumen de la P4 y de la P5.4, y actualización del README. | Revisamos cada corrección con nuestros datos: E(48) = P(48) − N(48) > 0 implica P real > N; leímos P(78) = 148.2 mm en la Tabla 1; recalculamos 2 + 884.225/1859.695 ≈ 2.4755; ejecutamos los 5 scripts y comparamos cada valor con el informe (±0.01). |
 
